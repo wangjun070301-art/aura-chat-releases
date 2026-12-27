@@ -1,36 +1,35 @@
 {
-  "version": "4.1.0",
-  "webVersion": "4.1.0",
-  "desktopVersion": "4.1.0",
-  "androidVersion": "4.1.0",
-  "androidVersionCode": 410,
+  "version": "4.1.1",
+  "webVersion": "4.1.1",
+  "desktopVersion": "4.1.1",
+  "androidVersion": "4.1.1",
+  "androidVersionCode": 411,
   "forceUpdate": false,
-  "releaseDate": "2026-12-27",
-  "releaseNotes": "v4.1.0：云端漫游表情包与历史记录无限翻页、全盘存储与内存精细治理、百倍极速流畅渲染重构、GitHub/Gitee/魔搭三源热更新。",
+  "releaseNotes": "v4.1.1：全面打通 GitHub / Gitee / 魔搭（ModelScope）三源热更新镜像分发，云端表情漫游、无限历史记录翻页、百倍丝滑满帧渲染。",
   "mirrors": [
     {
       "name": "Gitee",
       "manifestUrl": "https://gitee.com/wandering-scholar1/aura-chat-releases/raw/main/latest.json",
-      "desktopUrl": "https://gitee.com/wandering-scholar1/aura-chat-releases/releases/download/v4.1.0/AuraChat.Desktop.exe",
-      "androidUrl": "https://gitee.com/wandering-scholar1/aura-chat-releases/releases/download/v4.1.0/AuraChat_v4.1.0.apk"
+      "desktopUrl": "https://gitee.com/wandering-scholar1/aura-chat-releases/releases/download/v4.1.1/AuraChat.Desktop.exe",
+      "androidUrl": "https://gitee.com/wandering-scholar1/aura-chat-releases/releases/download/v4.1.1/AuraChat_v4.1.1.apk"
     },
     {
       "name": "ModelScope",
-      "manifestUrl": "https://modelscope.cn/models/wangjun070301/aura-chat-releases/resolve/master/latest.json",
-      "desktopUrl": "https://modelscope.cn/models/wangjun070301/aura-chat-releases/resolve/master/AuraChat.Desktop.exe",
-      "androidUrl": "https://modelscope.cn/models/wangjun070301/aura-chat-releases/resolve/master/AuraChat_v4.1.0.apk"
+      "manifestUrl": "https://modelscope.cn/models/makabakawangjun/aura-chat-releases/resolve/master/latest.json",
+      "desktopUrl": "https://modelscope.cn/models/makabakawangjun/aura-chat-releases/resolve/master/AuraChat.Desktop.exe",
+      "androidUrl": "https://modelscope.cn/models/makabakawangjun/aura-chat-releases/resolve/master/AuraChat_v4.1.1.apk"
     },
     {
       "name": "GitHub",
       "manifestUrl": "https://raw.githubusercontent.com/wangjun070301-art/aura-chat-releases/main/latest.json",
-      "desktopUrl": "https://github.com/wangjun070301-art/aura-chat-releases/releases/download/v4.1.0/AuraChat.Desktop.exe",
-      "androidUrl": "https://github.com/wangjun070301-art/aura-chat-releases/releases/download/v4.1.0/AuraChat_v4.1.0.apk"
+      "desktopUrl": "https://github.com/wangjun070301-art/aura-chat-releases/releases/download/v4.1.1/AuraChat.Desktop.exe",
+      "androidUrl": "https://github.com/wangjun070301-art/aura-chat-releases/releases/download/v4.1.1/AuraChat_v4.1.1.apk"
     },
     {
       "name": "Primary",
       "manifestUrl": "https://chat.wj070301.top/api/app/version",
       "desktopUrl": "https://chat.wj070301.top/releases/AuraChat.Desktop.exe",
-      "androidUrl": "https://chat.wj070301.top/releases/AuraChat_v4.1.0.apk"
+      "androidUrl": "https://chat.wj070301.top/releases/AuraChat_v4.1.1.apk"
     }
   ]
 }
